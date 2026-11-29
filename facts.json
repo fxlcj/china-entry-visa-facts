@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station",
   "homepage": "https://jiunotes.top/en/",
   "version": "1.0",
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Entry, Visa & Border Rules\", checked 2026-11-14, https://jiunotes.top/en/",
   "note": "Every figure carries its official source URL and the date it was re-checked. Copy the check date with the number.",
-  "count": 36,
+  "count": 38,
   "facts": [
     {
       "id": 1,
@@ -589,6 +589,40 @@
       "recheck_by": "2026-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 312
+    },
+    {
+      "id": 38,
+      "topic": "entry",
+      "claim_en": "China's unilateral visa-free policy is temporary and each country has its own end date, so the list must be re-checked before booking. Brunei's exemption has no end date; Russia's was extended on 20 May 2026 to 31 December 2027; the other 48 countries run to 31 December 2026. Nationals must hold an ordinary passport and the stay is capped at 30 days.",
+      "claim_zh": "中国单方面免签属临时政策、各国均设施行期限，出行前须复核名单。文莱免签未设期限；俄罗斯免签经国家移民管理局 2026 年 5 月 20 日通知延长至 2027 年 12 月 31 日 24 时；其余 48 国施行至 2026 年 12 月 31 日。须持普通护照，停留不超过 30 天。",
+      "value": "Russia to 2027-12-31; 48 others to 2026-12-31; Brunei open-ended",
+      "unit": "policy end dates",
+      "figure": "Russia to 2027-12-31; 48 others to 2026-12-31; Brunei open-ended policy end dates",
+      "source": {
+        "name": "National Immigration Administration — Notice on Extending the Unilateral Visa-Free Policy for Russia, 20 May 2026 (国家移民管理局《关于延长单方面免签政策的通知》2026-05-20, via 青岛政务网)",
+        "url": "https://www.qingdao.gov.cn/zwgk/xxgk/gaj/ywflxx_561/hjgl/202605/t20260522_10601027.shtml"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 155
+    },
+    {
+      "id": 39,
+      "topic": "entry",
+      "claim_en": "An earlier Chinese visa-centre FAQ gave 14 September 2026 as the end of Russia's visa-free entry, conflicting with its English notice. The conflict is now resolved: on 20 May 2026 the National Immigration Administration extended the policy to 31 December 2027, so the 2027 date is authoritative and the older 2026 date should not be used.",
+      "claim_zh": "此前签证中心中文问答称俄罗斯免签止于 2026 年 9 月 14 日，与其英文公告冲突。该矛盾现已解决：国家移民管理局 2026 年 5 月 20 日通知将对俄免签延长至 2027 年 12 月 31 日，应以 2027 年这一官方日期为准，不应再沿用旧的 2026 年日期。",
+      "value": "resolved: 2027-12-31 authoritative",
+      "unit": "conflicting official end dates",
+      "figure": "resolved: 2027-12-31 authoritative conflicting official end dates",
+      "source": {
+        "name": "National Immigration Administration — Notice on Extending the Unilateral Visa-Free Policy for Russia, 20 May 2026 (国家移民管理局《关于延长单方面免签政策的通知》2026-05-20, via 青岛政务网)",
+        "url": "https://www.qingdao.gov.cn/zwgk/xxgk/gaj/ywflxx_561/hjgl/202605/t20260522_10601027.shtml"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 302
     }
   ]
 }
