@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station",
   "homepage": "https://jiunotes.top/en/",
   "version": "1.0",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Entry, Visa & Border Rules\", checked 2026-11-14, https://jiunotes.top/en/",
   "note": "Every figure carries its official source URL and the date it was re-checked. Copy the check date with the number.",
-  "count": 38,
+  "count": 39,
   "facts": [
     {
       "id": 1,
@@ -623,6 +623,23 @@
       "recheck_by": "2027-05-28",
       "added_from": "db-backfill",
       "db_fact_id": 302
+    },
+    {
+      "id": 40,
+      "topic": "entry",
+      "claim_en": "China’s unilateral visa-free policy is temporary: each country has its own end date, so the list must be re-checked before booking. Per the Chinese consulate’s visa-free FAQ, Brunei’s exemption is open-ended and the other 49 countries, Russia included, run to 31 December 2026. A separate consular notice reported Russia’s exemption as extended to 31 December 2027, but the National Immigration Administration’s country list does not carry that date, so treat 31 December 2026 as the working limit. The National Immigration Administration republishes the list whenever countries are added or dates are extended.",
+      "claim_zh": "中国单方面免签属临时政策，各国分别设有施行期限，出行前须复核名单。据中国驻外使领馆免签政策问答：文莱免签未设期限，含俄罗斯在内的其余 49 国施行至 2026 年 12 月 31 日。另有领事通知称俄罗斯已延至 2027 年 12 月 31 日，但国家移民管理局国别名单未载明该日期，故按 2026 年 12 月 31 日这一较保守口径处理。国家移民管理局在增列国家或延期时会重新公布名单。",
+      "value": "Brunei open-ended / 49 countries incl. Russia to 2026-12-31",
+      "unit": "policy end dates",
+      "figure": "Brunei open-ended / 49 countries incl. Russia to 2026-12-31 policy end dates",
+      "source": {
+        "name": "中国驻温哥华总领事馆·单方面免签政策常见问题解答",
+        "url": "https://vancouver.china-consulate.gov.cn/chn/tztg/202602/t20260217_11860942.htm"
+      },
+      "checked_on": "2026-12-05",
+      "recheck_by": "2027-03-15",
+      "added_from": "db-backfill",
+      "db_fact_id": 889
     }
   ]
 }
