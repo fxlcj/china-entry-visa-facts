@@ -3,6 +3,11 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-09 — DB value sync (drift corrected)
+
+- #34 `entry`: The same visa-centre network publishes two different end dates for Rus… → An earlier Chinese visa-centre FAQ gave 14 September 2026 as the end o… (DB checked 2026-12-09)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-12-08 — DB value sync (drift corrected)
 
 - #34 `entry`: The same visa-centre network publishes two different end dates for Rus… → An earlier Chinese visa-centre FAQ gave 14 September 2026 as the end o… (DB checked 2026-12-05)
